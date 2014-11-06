@@ -89,6 +89,11 @@ CNAME gw1.orderofthebee.org blog
 CNAME gw1.orderofthebee.org demo
 ...
 
+Update:
+DNS is set up as follows
+CNAMES: vm1, vm2, ..., blog, demo, showcase 
+A hosts: esx1, gw1 (also PTR is setup for both IPs)
+
 SSH to the VMs should be done by VPN or NATed ports thru the public gateway IP
 e.g.
 vm1: 176.9.147.86:2201
