@@ -39,5 +39,6 @@ Any change in the infrastructure should be documented anyhow to allow the team t
 ### configure mail in and out
 * fix MX, PTR and SPF records
 * Do we really need a split domain (different mx servers)? Are there any Cons for a single smart host?
+Do prepare or decide anything we need to document the status quo first.
 
 # Minutes
