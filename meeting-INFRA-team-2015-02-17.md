@@ -4,13 +4,13 @@
 > We also need to clearly define some concrete tasks and which skill sets they need so we can engage all the bees to wake them up. 
 
 # Agenda
-## Status quo
+## 1. Status quo
 Collect and describe what has been done so far
 ### Infrastructure server
 Heiko
 ### Puppet builds
 Martin
-## Requirements INFRA
+## 2. Requirements INFRA
 What are the requirements and use cases the new infrastructure should solve?
 ### Bee core services
 Network (firewall, reverse proxy, user management, VPN), mail, blog, website, demo, buildserver, internal documents & communication etc.
@@ -19,7 +19,7 @@ VMs with defined OSes to be reset or cloned for development and test
 ### Bee distro service
 VMs with services for automatic build, test, deployment (e.g. hudson)
 VMs with defined client OSes for manual and automated testing (Different Windows Versions, Browsers, Office)
-## Compliance
+## 3. Compliance
 The order of the bees is no official organisation which means OOTB can't be the owner of any assets (domain, servers, logo trademarks), rights (code) and goods. Servers, domains need to be orderd & paid by real persons or organisations. This means these real people and organisations registering or ordering these assets have all rights and duties. Besides the rights they will also be responsible for every kind of damage or breach of law. To minimize the risk of prosecution caused by activities from others, rules have to be applied and monitored. Also the law has to be identified which will apply (country of the registrant/owner/order party)
 ### Data Protection
 document if and where personal data is stored, how is the data used and what is beeing done to protect this data
