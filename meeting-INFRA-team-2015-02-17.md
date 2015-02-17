@@ -28,6 +28,7 @@ document if and where personal data is stored, how is the data used and what is 
 * Who should get access in which role?
 * Should access be monitored?
 * Do we persist on real identities and how do we archive this?
+
 ### Transparency rules and approvals
 Who will be responsible to grant access to resources, grant people to roles?
 What are the rules and guidelines to grant anybody access or a role?
