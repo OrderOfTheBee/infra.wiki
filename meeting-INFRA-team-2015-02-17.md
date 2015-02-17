@@ -35,7 +35,9 @@ What are the rules and guidelines to grant anybody access or a role?
 How to document who had access in which role in which timeframe and who applied that?
 ### How to process changes
 Any change in the infrastructure should be documented anyhow to allow the team to support if something goes wrong. How to manage config changes in a pragmatic way?
-## Open issues
-configure mail in and out
+## 4. Open issues
+### configure mail in and out
+* fix MX, PTR and SPF records
+* Do we really need a split domain (different mx servers)? Are there any Cons for a single smart host?
 
 # Minutes
